@@ -1,3 +1,5 @@
+# Simply Redstone Systems Wiki
+
 This wiki gives surface level information on the features added by Simply Redstone Systems. For in-depth information, crafting recipes, how-to-use guides and more, please refer to the in-game Guidebook added by the mod._
 
 > _In the elements of this mod (such as the sides of a block), the color red generally represents redstone signal input sides, while blue represents signal output sides, and yellow represents inverted signal output sides._

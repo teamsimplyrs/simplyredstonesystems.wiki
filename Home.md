@@ -12,6 +12,6 @@ This wiki gives surface level information on the features added by Simply Redsto
 
 ***
 ## Credits and Licensing
-Code, art, models, animations, recipes and all other elements are implemented by [CriTMx](https://github.com/CriTMx) & [Belvix](https://github.com/Belvix)
+Code, art, models, animations, recipes and all other elements are implemented by [CriTMx](https://github.com/CriTMx) & [Belvix](https://github.com/Belvix).<br>
 This mod is published under the [MIT License](https://opensource.org/licenses/MIT)
 
